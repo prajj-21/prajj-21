@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-banner.png" alt="Prajjawal Chomiyal — Data Engineer, Data and AI Consulting interests" width="100%" /></p>
+<p align="center"><img src="hero-banner.png" alt="Prajjawal Chomiyal — Data Engineer, Data and AI Consulting interests" width="100%" /></p>
 
 <h1 align="center">Prajjawal Chomiyal</h1>
 <p align="center">Data Engineer | Databricks | Cloud &amp; Generative AI</p>
@@ -54,13 +54,13 @@ I'm a **Data Engineer at Eucloid Data Solutions** and a B.Tech Computer Science 
 
 ## From Data to Impact
 
-![Conceptual data engineering workflow](assets/data-architecture.svg)
+![Conceptual data engineering workflow](data-architecture.svg)
 
 ## 🚀 Featured Projects & Engineering Initiatives
 
 ### 01 · Databricks Migration Accelerator
 
-<img src="assets/migration-accelerator.png" width="280" alt="Project illustration" />
+<img src="migration-accelerator.png" width="280" alt="Project illustration" />
 
 **Challenge:** Modernize legacy data workloads.  
 **Approach:** SQL conversion, schema migration and data validation.  
@@ -68,7 +68,7 @@ I'm a **Data Engineer at Eucloid Data Solutions** and a B.Tech Computer Science 
 
 ### 02 · AI-Powered Prior Authorization
 
-<img src="assets/prior-authorization.png" width="280" alt="Project illustration" />
+<img src="prior-authorization.png" width="280" alt="Project illustration" />
 
 **Challenge:** Streamline healthcare authorization review.  
 **Approach:** Multi-agent workflows for evidence gathering and review support.  
@@ -76,7 +76,7 @@ I'm a **Data Engineer at Eucloid Data Solutions** and a B.Tech Computer Science 
 
 ### 03 · Telecom Customer 360 Accelerator
 
-<img src="assets/telecom-customer360.png" width="280" alt="Project illustration" />
+<img src="telecom-customer360.png" width="280" alt="Project illustration" />
 
 **Challenge:** Unify fragmented customer data.  
 **Approach:** Reusable dbt-based analytics blueprint.  
@@ -84,7 +84,7 @@ I'm a **Data Engineer at Eucloid Data Solutions** and a B.Tech Computer Science 
 
 ### 04 · Serverless Readiness Gate
 
-<img src="assets/serverless-readiness.png" width="280" alt="Project illustration" />
+<img src="serverless-readiness.png" width="280" alt="Project illustration" />
 
 **Challenge:** Identify migration compatibility issues before execution.  
 **Approach:** Static analysis of notebooks and workload configurations.  
@@ -118,4 +118,4 @@ Interested in modern data architectures, AI solutions or international engineeri
   
 </div>
 
-<p align="center"><img src="assets/footer-banner.png" width="100%" alt="Building scalable systems and creating business value" /></p>
+<p align="center"><img src="footer-banner.png" width="100%" alt="Building scalable systems and creating business value" /></p>
