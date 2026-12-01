@@ -1,8 +1,7 @@
-[README.md](https://github.com/user-attachments/files/35672310/README.md)
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=Prajjawal%20Chomiyal&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20Data%20%26%20AI&descAlignY=60" alt="Prajjawal Chomiyal — Data Engineer" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Scalable+Data+Platforms;Databricks+%7C+PySpark+%7C+Cloud;Exploring+Generative+AI;Turning+Data+into+Business+Value" alt="Professional focus" />
-</div>
+[README_fixed.md](https://github.com/user-attachments/files/35672429/README_fixed.md)
+<h1 align="center">Prajjawal Chomiyal</h1>
+<h3 align="center">Data Engineer · Databricks · Cloud &amp; Generative AI</h3>
+<p align="center">Building reliable data platforms and intelligent enterprise solutions.</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/prajjawal-chomiyal-109378229/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -55,12 +54,25 @@ I'm a **Data Engineer at Eucloid Data Solutions** and a B.Tech Computer Science 
 
 ## 🚀 Featured Projects & Engineering Initiatives
 
-| Initiative | Focus | Technologies |
-|---|---|---|
-| **Databricks Migration Accelerator** | Source-to-Lakehouse migration, SQL conversion and validation | Python, Databricks, SQL |
-| **AI-Powered Prior Authorization** | Multi-agent workflows for healthcare authorization review | GenAI, LLMs, AI Agents |
-| **Telecom Customer 360 Accelerator** | Reusable data engineering blueprint for customer analytics | dbt, SQL, Databricks |
-| **Serverless Readiness Gate** | Static compatibility analysis before serverless migration | Python, Databricks |
+### 01 · Databricks Migration Accelerator
+**Challenge:** Modernize legacy data workloads.  
+**Approach:** SQL conversion, schema migration and data validation.  
+`Python` · `Databricks` · `SQL`
+
+### 02 · AI-Powered Prior Authorization
+**Challenge:** Streamline healthcare authorization review.  
+**Approach:** Multi-agent workflows for evidence gathering and review support.  
+`Generative AI` · `LLMs` · `AI Agents`
+
+### 03 · Telecom Customer 360 Accelerator
+**Challenge:** Unify fragmented customer data.  
+**Approach:** Reusable dbt-based analytics blueprint.  
+`dbt` · `SQL` · `Databricks`
+
+### 04 · Serverless Readiness Gate
+**Challenge:** Identify migration compatibility issues before execution.  
+**Approach:** Static analysis of notebooks and workload configurations.  
+`Python` · `Databricks`
 
 *These initiatives include professional work and prototypes. Public demos and documentation may be added where permitted.*
 
@@ -75,11 +87,11 @@ I'm a **Data Engineer at Eucloid Data Solutions** and a B.Tech Computer Science 
 | Introduction to Large Language Models | LinkedIn Learning | [View credential](https://www.linkedin.com/learning/certificates/857b3f76b4cce0959c126cfd2237e5e7c50f33bc3d28ee817a12d56010a1e4be) |
 | SQL (Basic) | HackerRank | [View credential](https://www.hackerrank.com/certificates/24c830e797e9) |
 
-## 📊 GitHub Analytics
+## 📊 GitHub Activity
+
+[Explore my repositories](https://github.com/prajj-21?tab=repositories) · [View my contributions](https://github.com/prajj-21)
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prajj-21&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajj-21&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=prajj-21&theme=tokyonight&hide_border=true" alt="Contribution streak" />
   <br />
