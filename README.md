@@ -1,7 +1,7 @@
-[README_fixed.md](https://github.com/user-attachments/files/35672429/README_fixed.md)
+<p align="center"><img src="assets/hero-banner.png" alt="Prajjawal Chomiyal — Data Engineer, Data and AI Consulting interests" width="100%" /></p>
+
 <h1 align="center">Prajjawal Chomiyal</h1>
-<h3 align="center">Data Engineer · Databricks · Cloud &amp; Generative AI</h3>
-<p align="center">Building reliable data platforms and intelligent enterprise solutions.</p>
+<p align="center">Data Engineer | Databricks | Cloud &amp; Generative AI</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/prajjawal-chomiyal-109378229/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -52,24 +52,40 @@ I'm a **Data Engineer at Eucloid Data Solutions** and a B.Tech Computer Science 
 ![Power BI](https://img.shields.io/badge/Power_BI-B58900?style=for-the-badge)
 ![Terraform Basics](https://img.shields.io/badge/Terraform_Basics-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 
+## From Data to Impact
+
+![Conceptual data engineering workflow](assets/data-architecture.svg)
+
 ## 🚀 Featured Projects & Engineering Initiatives
 
 ### 01 · Databricks Migration Accelerator
+
+<img src="assets/migration-accelerator.png" width="280" alt="Project illustration" />
+
 **Challenge:** Modernize legacy data workloads.  
 **Approach:** SQL conversion, schema migration and data validation.  
 `Python` · `Databricks` · `SQL`
 
 ### 02 · AI-Powered Prior Authorization
+
+<img src="assets/prior-authorization.png" width="280" alt="Project illustration" />
+
 **Challenge:** Streamline healthcare authorization review.  
 **Approach:** Multi-agent workflows for evidence gathering and review support.  
 `Generative AI` · `LLMs` · `AI Agents`
 
 ### 03 · Telecom Customer 360 Accelerator
+
+<img src="assets/telecom-customer360.png" width="280" alt="Project illustration" />
+
 **Challenge:** Unify fragmented customer data.  
 **Approach:** Reusable dbt-based analytics blueprint.  
 `dbt` · `SQL` · `Databricks`
 
 ### 04 · Serverless Readiness Gate
+
+<img src="assets/serverless-readiness.png" width="280" alt="Project illustration" />
+
 **Challenge:** Identify migration compatibility issues before execution.  
 **Approach:** Static analysis of notebooks and workload configurations.  
 `Python` · `Databricks`
@@ -91,12 +107,7 @@ I'm a **Data Engineer at Eucloid Data Solutions** and a B.Tech Computer Science 
 
 [Explore my repositories](https://github.com/prajj-21?tab=repositories) · [View my contributions](https://github.com/prajj-21)
 
-<div align="center">
-  <br />
-  <img src="https://streak-stats.demolab.com?user=prajj-21&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-  <br />
-  <img src="https://komarev.com/ghpvc/?username=prajj-21&label=Profile%20Views&color=2563eb&style=flat" alt="Profile views" />
-</div>
+
 
 ## 🤝 Let's Connect
 
@@ -104,5 +115,7 @@ Interested in modern data architectures, AI solutions or international engineeri
 
 <div align="center">
   <b>Building scalable systems. Exploring intelligent solutions. Creating business value.</b>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" alt="" />
+  
 </div>
+
+<p align="center"><img src="assets/footer-banner.png" width="100%" alt="Building scalable systems and creating business value" /></p>
