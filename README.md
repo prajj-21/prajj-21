@@ -1,118 +1,96 @@
-# Prajjawal Chomiyal
+[README.md](https://github.com/user-attachments/files/35672310/README.md)
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=Prajjawal%20Chomiyal&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20Data%20%26%20AI&descAlignY=60" alt="Prajjawal Chomiyal — Data Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Scalable+Data+Platforms;Databricks+%7C+PySpark+%7C+Cloud;Exploring+Generative+AI;Turning+Data+into+Business+Value" alt="Professional focus" />
+</div>
 
-### Data Engineer | Databricks | Data & AI | Cloud Engineering
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+Scalable+Data+Platforms;Engineering+Modern+Data+Pipelines;Exploring+Generative+AI+%26+Intelligent+Systems;Turning+Complex+Data+into+Business+Value](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Building+Scalable+Data+Platforms;Engineering+Modern+Data+Pipelines;Exploring+Generative+AI+%26+Intelligent+Systems;Turning+Complex+Data+into+Business+Value)" alt="Typing SVG" /> \</p>
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/prajjawal-chomiyal-109378229/](https://www.linkedin.com/in/prajjawal-chomiyal-109378229/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:prajjawal2003\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/prajj-21](https://github.com/prajj-21)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
-
----
+<div align="center">
+  <a href="https://www.linkedin.com/in/prajjawal-chomiyal-109378229/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:prajjawal2003@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/prajj-21"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
 
 ## 👨‍💻 About Me
 
-I'm a **Data Engineer at Eucloid Data Solutions**, passionate about building scalable data platforms, modernizing enterprise data ecosystems, and exploring intelligent AI-driven solutions.
+I'm a **Data Engineer at Eucloid Data Solutions** and a B.Tech Computer Science (AI & ML) graduate from UPES. I work on enterprise data platform modernization, cloud migrations and scalable data pipelines.
 
-My work and interests span across data engineering, cloud migrations, Lakehouse architecture, distributed data processing, and Generative AI.
-
-I enjoy working at the intersection of **technology, data, and business**, turning complex engineering challenges into practical solutions.
-
-- 💼 Data Engineer at **Eucloid Data Solutions**
-- ⚡ Working with **Databricks, Apache Spark, PySpark and SQL**
-- ☁️ Experience across **AWS, GCP and modern Lakehouse platforms**
-- 🔄 Interested in enterprise data migrations and pipeline optimization
-- 🏗️ Building reusable Data Engineering accelerators
-- 🤖 Exploring **Generative AI, LLMs, AI Agents and multi-agent systems**
-- 🎯 Interested in **Data & AI Consulting and technology-driven business transformation**
-
----
+- Building data solutions with **Databricks, Apache Spark, PySpark, Python and SQL**.
+- Working across AWS, GCP and modern Lakehouse architectures.
+- Exploring reusable migration accelerators, data quality and serverless optimization.
+- Developing an interest in Generative AI, multi-agent systems and Data & AI Consulting.
+- Open to international collaborations and remote opportunities.
 
 ## 🧰 Technology Stack
 
 ### Data Engineering & Processing
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black](https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge\&logo=apachespark\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Delta_Lake-003366?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/Delta_Lake-003366?style=for-the-badge\&logo=databricks\&logoColor=white)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-003366?style=for-the-badge&logo=databricks&logoColor=white)
 
 ### Cloud & Data Platforms
 
-\<p>   \<img src="[https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge\&logo=databricks\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge\&logo=googlebigquery\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Amazon_Redshift-8C4FFF?style=for-the-badge&logo=amazonredshift&logoColor=white](https://img.shields.io/badge/Amazon_Redshift-8C4FFF?style=for-the-badge\&logo=amazonredshift\&logoColor=white)" /> \</p>
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Unity Catalog](https://img.shields.io/badge/Unity_Catalog-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 
-### Data Transformation & DevOps
+### Data Transformation & Development
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge\&logo=dbt\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge\&logo=terraform\&logoColor=white)" />
-\</p>
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-### AI, Machine Learning & Analytics
+### AI, Analytics & Learning
 
-\<p>   \<img src="[https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/LLMs-5A45FF?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/LLMs-5A45FF?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" /> \</p>
-
----
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-5A45FF?style=for-the-badge)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-B58900?style=for-the-badge)
+![Terraform Basics](https://img.shields.io/badge/Terraform_Basics-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 
 ## 🚀 Featured Projects & Engineering Initiatives
 
-I enjoy building practical solutions around real-world enterprise challenges.
+| Initiative | Focus | Technologies |
+|---|---|---|
+| **Databricks Migration Accelerator** | Source-to-Lakehouse migration, SQL conversion and validation | Python, Databricks, SQL |
+| **AI-Powered Prior Authorization** | Multi-agent workflows for healthcare authorization review | GenAI, LLMs, AI Agents |
+| **Telecom Customer 360 Accelerator** | Reusable data engineering blueprint for customer analytics | dbt, SQL, Databricks |
+| **Serverless Readiness Gate** | Static compatibility analysis before serverless migration | Python, Databricks |
 
-| Project                              | What it focuses on                                                                                                      | Tech Stack              |
-| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| **Databricks Migration Accelerator** | Streamlining source-to-Lakehouse migration, schema conversion and validation workflows.                                 | Python, Databricks, SQL |
-| **AI-Powered Prior Authorization**   | Exploring multi-agent workflows for healthcare prior authorization processes.                                           | GenAI, LLMs, AI Agents  |
-| **Telecom Customer 360 Accelerator** | A reusable dbt-based data engineering blueprint for unified telecom customer analytics.                                 | dbt, SQL, Databricks    |
-| **Serverless Readiness Gate**        | Static analysis to identify potential compatibility issues before migrating Databricks workloads to serverless compute. | Python, Databricks      |
-
-*These initiatives represent a mix of professional experience, prototypes and independent development. Public repositories and detailed implementation documentation will be added as they are ready.*
-
----
+*These initiatives include professional work and prototypes. Public demos and documentation may be added where permitted.*
 
 ## 🏆 Certifications & Credentials
 
-### Databricks
-
-- 🥇 [Databricks Certified Generative AI Engineer Associate](https://credentials.databricks.com/d7dc9d9d-6161-46eb-83e2-1b55ca5720c3)
-- 🥇 [Databricks Certified Data Engineer Associate](https://credentials.databricks.com/fbb6a418-4b2a-49bb-88af-d110eefa990d)
-
-### Cisco
-
-- 📊 [Introduction to Data Science](https://www.credly.com/badges/728674cf-13b2-40ab-8af9-6b5ce4b46ce3/linked_in_profile)
-- 📈 [Data Analytics Essentials](https://www.credly.com/badges/6c293286-6910-4462-b869-f4d7f832b737/linked_in_profile)
-
-### LinkedIn Learning
-
-- 🤖 [Introduction to Large Language Models](https://www.linkedin.com/learning/certificates/857b3f76b4cce0959c126cfd2237e5e7c50f33bc3d28ee817a12d56010a1e4be)
-
-### HackerRank
-
-- 💻 [SQL (Basic) – Verified Skill](https://www.hackerrank.com/certificates/24c830e797e9)
-
----
+| Credential | Issuer | Verification |
+|---|---|---|
+| Databricks Certified Generative AI Engineer Associate | Databricks | [View credential](https://credentials.databricks.com/d7dc9d9d-6161-46eb-83e2-1b55ca5720c3) |
+| Databricks Certified Data Engineer Associate | Databricks | [View credential](https://credentials.databricks.com/fbb6a418-4b2a-49bb-88af-d110eefa990d) |
+| Introduction to Data Science | Cisco | [View credential](https://www.credly.com/badges/728674cf-13b2-40ab-8af9-6b5ce4b46ce3/linked_in_profile) |
+| Data Analytics Essentials | Cisco | [View credential](https://www.credly.com/badges/6c293286-6910-4462-b869-f4d7f832b737/linked_in_profile) |
+| Introduction to Large Language Models | LinkedIn Learning | [View credential](https://www.linkedin.com/learning/certificates/857b3f76b4cce0959c126cfd2237e5e7c50f33bc3d28ee817a12d56010a1e4be) |
+| SQL (Basic) | HackerRank | [View credential](https://www.hackerrank.com/certificates/24c830e797e9) |
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=prajj-21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=prajj-21\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=prajj-21&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=prajj-21\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">   \<img width="90%" src="[https://streak-stats.demolab.com?user=prajj-21&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=prajj-21\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=prajj-21&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=prajj-21\&label=Profile%20Views\&color=0e75b6\&style=flat)" /> \</p>
-
----
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prajj-21&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajj-21&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=prajj-21&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=prajj-21&label=Profile%20Views&color=2563eb&style=flat" alt="Profile views" />
+</div>
 
 ## 🤝 Let's Connect
 
-I'm always open to connecting with engineers, data professionals, technology consultants, and people building impactful solutions.
+Interested in modern data architectures, AI solutions or international engineering collaborations? Reach me on [LinkedIn](https://www.linkedin.com/in/prajjawal-chomiyal-109378229/) or [email](mailto:prajjawal2003@gmail.com).
 
-Whether it's discussing modern data architectures, Databricks, Generative AI, or exploring interesting collaborations, feel free to reach out.
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/prajjawal-chomiyal-109378229/](https://www.linkedin.com/in/prajjawal-chomiyal-109378229/)">     \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s_Connect-LinkedIn-blue?style=for-the-badge&logo=linkedin" />   \</a>   \<a href="mailto\:prajjawal2003\@gmail.com">     \<img src="[https://img.shields.io/badge/Drop_a_Mail-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Drop_a_Mail-Contact-red?style=for-the-badge\&logo=gmail)" />   \</a> \</p>
-
-\<p align="center">   \<b>Building scalable systems. Exploring intelligent solutions. Creating impact through technology. 🚀\</b> \</p>
+<div align="center">
+  <b>Building scalable systems. Exploring intelligent solutions. Creating business value.</b>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" alt="" />
+</div>
