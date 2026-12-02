@@ -75,7 +75,7 @@ Improved visibility into financial operations, reconciliation discrepancies and 
 
 `Python` · `PySpark` · `SQL` · `DuckDB` · `dbt` · `Streamlit`
 
-[View Repository](REPLACE_WITH_FINTECH_REPOSITORY_URL)
+[View Repository](https://github.com/prajj-21/Fintech-Data-Intelligence-Platform)
 
 ---
 
@@ -105,7 +105,7 @@ Designed to reduce manual migration effort, improve migration visibility and ide
 
 `Python` · `Databricks` · `SQL` · `SQLGlot` · `Streamlit`
 
-[View Repository](REPLACE_WITH_MIGRATION_REPOSITORY_URL)
+[View Repository](https://github.com/prajj-21/lakeshift)
 
 ---
 
@@ -138,7 +138,7 @@ This portfolio solution supports human reviewers and does not independently make
 
 `Python` · `Generative AI` · `LLMs` · `RAG` · `AI Agents`
 
-[View Repository](REPLACE_WITH_HEALTHCARE_REPOSITORY_URL)
+[View Repository](https://github.com/prajj-21/prior-auth)
 
 ---
 
